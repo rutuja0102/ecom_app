@@ -46,7 +46,7 @@ const createProductController = async (req, res) => {
     res.status(500).send({
       success: false,
       message: "Error while creating product",
-      error,
+      error: error.message,
     });
   }
 };
@@ -231,3 +231,4 @@ module.exports = {
   filterProductsController,
   searchProductController,
 };
+
